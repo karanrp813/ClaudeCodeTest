@@ -5,8 +5,31 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## Repository
 
 **GitHub:** https://github.com/karanrp813/ClaudeCodeTest
+**Branch:** `master`
 
-After every change, commit with a descriptive message and push to `origin/master`. The user relies on GitHub as the source of truth for reverting changes.
+### Git workflow — mandatory
+
+Commit and push to `origin/master` after every meaningful unit of work — a completed feature, a bug fix, a refactor, or any logical stopping point. Never leave a session with uncommitted changes.
+
+Each commit should be scoped to one change (don't bundle unrelated edits). Use this format:
+
+```
+Short imperative summary (50 chars or less)
+
+Optional body explaining what changed and why.
+Bullet points are fine for multiple items.
+```
+
+Examples of good messages: `Fix rocket explosion not triggering screen shake`, `Add enemy HP bars above all enemy types`, `Refactor wave spawning to use shuffled queue`.
+
+Push immediately after every commit:
+```bash
+git add <files>
+git commit -m "..."
+git push origin master
+```
+
+The user relies on GitHub to revert to any previous state, so a complete history of small, clean commits is more valuable than one large commit at the end.
 
 ## Running the Projects
 
